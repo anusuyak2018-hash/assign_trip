@@ -1,0 +1,69 @@
+Vehicle Id,Name,Capacity Type,Comment,MDC Login,VIN,Vehicle Group,Inactive,Licence Plate,Image URL,Make,Model,Color,Year
+83047,GA01,3 AMB,,GA01,JTDBCMFE8S3076464,Georgia,False,SKT3890,,Toyota,Corolla Hybrid,White,2025
+83049,GA02,3 AMB,,GA02,JTDBCMFEXS3077115,Georgia,False,SKT3891,,Toyota,Corolla Hybrid,White,2025
+83050,GA03,3 AMB,,GA03,JTDBCMFE5SJ040985,Georgia,False,SKT3892,,Toyota ,Corolla Hybrid,White,2025
+83051,GA04,3 AMB,,GA04,JTDBCMFE0S3079567,Georgia,False,SKT3893,,Toyota ,Corolla Hybrid,White,2025
+83644,GA05,3 AMB,,GA05,JTDEAMDE2N3008509,Georgia,False,S2309600,,Toyota,Corolla Hybrid,Silver,2022
+83729,GA06,3 AMB,,GA06,JTDEAMDE5N3008374,Georgia,False,SC2315444,,Toyota,Co0rolla Hybrid,Silver,2022
+84141,GA07,3 AMB,,GA07,JTDEAMDE8NJ044247,Georgia,False,S2349242,,Toyota,Corolla Hybrid,Silver,2022
+84142,GA08,3 AMB,,GA08,JTDBCMFE6PJ002432,Georgia,False,S2349256,,Toyota,Corolla Hybrid,Blue,2023
+66903,NC01,3 AMB,,NC01,JTDEAMDE4N3010276,North Carolina,False,KBF 9420,,Toyota,Corolla Hybrid,Silver,2022
+67155,NC02,3 AMB,,NC02,JTDEAMDEXN3010850,North Carolina,False,KBF 9451,,Toyota,Corolla Hybrid,Silver,2022
+67162,NC03,3 AMB,,NC03,JTDEAMDE0NJ059065,North Carolina,False,KBF 9421,,Toyota,Corolla Hybrid,Gray,2022
+67590,NC04,3 AMB,,NC04,JTDEAMDE4N3012531,North Carolina,False,KBW 4722,,Toyota,Corolla Hybrid,White,2022
+69646,NC05,3 AMB,,NC05,JTDBCMFE8PJ001203,North Carolina,False,KEA-5101,,Toypta,Corolla Hybrid,Blue,2023
+71296,NC06,3 AMB,,NC06,JTDBCMFE4P3013708,North Carolina,False,KFA 1283,,Toyota,Corolla Hybrid,Blue,2023
+74317,NC07,3 AMB,,NC07,JTDBCMFEXP3003099,North Carolina,False,KME 1155,,Toyota,Corolla Hybrid,silver,2023
+76527,NC08,3 AMB,,NC08,JTDEBRBE3LJ006421,North Carolina,False,LAW 5219,,Toyota,Corolla Hybrid,White,2020
+76906,NC09,3 AMB,,NC09,JTDEAMDE3NJ043541,North Carolina,False,LBN 6807,,Toyota,Corolla Hybrid,White,2022
+76907,NC10,3 AMB,,NC10,JTDEBRBE3LJ028712,North Carolina,False,LBN 6806,,Toyota,Corolla Hybrid,Silver,2020
+78474,NC11,3 AMB,,NC11,JTDEAMDE1MJ003523,North Carolina,False,VDW 4822,,Toyota,Corolla Hybrid,Black,2021
+79067,NC12,3 AMB,,NC12,JTDEAMDE5NJ043377,North Carolina,False,RJD 8694,,Toyota ,Corolla Hybrid,Silver,2022
+79867,NC13,3 AMB,,NC13,JTDEAMDE4NJ043399,North Carolina,False,LCR 8035,,Toyota,Corolla Hybrid,Silver,2022
+80763,NC14,3 AMB,,NC14,JTDEBRBE8LJ006544,North Carolina,False,LCR8706,,Toyota,Corolla Hybrid,Silver,2020
+80876,NC15,3 AMB,,NC15,JTDEBRBE5LJ028176,North Carolina,False,LCR 8707,,Toyota,Corolla Hybrid,White,2020
+80877,NC16,3 AMB,,NC16,JTDBCMFE1P3005727,North Carolina,False,LCR 8708,,Toyota,Corolla Hybrid,Gray,2023
+80885,NC17,3 AMB,,NC17,JTDBCMFE9P3011310,North Carolina,False,LCR9499,,Toypta,Corolla Hybrid,Gray,2023
+81350,NC18,3 AMB,,NC18,JTDEBRBE3LJ028399,North Carolina,False,LCR9318,,Toyota,Corolla Hybrid,White,2020
+81351,NC19,3 AMB,,NC19,JTDEAMDE0NJ044209,North Carolina,False,LCR9319,,Toyota,Corolla Hybrid,Siver,2022
+81352,NC20,3 AMB,,NC20,JTDEBRBE0LJ027923,North Carolina,False,LCR9320,,Toyota,Corolla Hybrid,,2020
+82349,NC21,3 AMB,,NC21,JTDEAMDE5MJ026917,North Carolina,False,LCR9500,,Toyota,Corolla Hybrid,White,2021
+82350,NC22,3 AMB,,NC22,JTDEBRBE0LJ007395,North Carolina,False,LHN2001,,Toyota ,Corolla Hybrid,Blue/Gray,2020
+84266,NC23,3 AMB,,NC23,JTDBCMFE3S3103053,North Carolina,False,40372463,,Toyota,Corolla Hybrid,Silver,2025
+85221,NC24,3 AMB,,NC24, JTDBCMFEXS3105169,North Carolina,False,40380829,,Toyota,Corolla Hybrid,Grey,2025
+74305,SC01,3 AMB,,SC01,KMHLM4AJ9NU023904,South Carolina,False,,,,,,
+74306,SC02,3 AMB,,SC02,JTDEAMDE6NJ050886,South Carolina,False,VMN 508,,Toyota,Corolla Hybrid,Silver,2022
+74307,SC03,3 AMB,,SC03,JTDEAMDE2NJ056135,South Carolina,False,QNR 329,,Toyota,Corolla Hybrid,Blue,2022
+74308,SC04,3 AMB,,SC04,JTDEAMDE8NJ056124,South Carolina,False,QYJ 785,,Toyota,Corolla Hybrid,Red,2022
+74309,SC05,3 AMB,,SC05,JTDEAMDE5NJ057022,South Carolina,False,QFV 235,,Toyota,Corolla Hybrid,Black,2022
+74310,SC06,3 AMB,,SC06,JTDEAMDE4N3008253,South Carolina,False,RSN 884,,Toyota,Corolla Hybrid,Silver,2022
+74311,SC07,3 AMB,,SC07,JTDEAMDE0N3007357,South Carolina,False,748 BCU,,Toyota,Corolla Hybrid,White,2022
+74312,SC08,3 AMB,,SC08,JTDEAMDE6NJ057739,South Carolina,False,USB 954,,Toyota,Corolla Hybrid,Blue,2022
+74313,SC09,3 AMB,,SC09,JTDEAMDE8N3012290,South Carolina,False,168 AUI,,Toyota,Corolla Hybrid,White,2022
+74314,SC10,3 AMB,,SC10,JTDEAMDE8N3012919,South Carolina,False,VVS 507,,Toyota,Corolla Hybrid,White,2022
+74315,SC11,3 AMB,,SC11,JTDEAMDEXN3013117,South Carolina,False,167 AUI,,Toyota,Corolla Hybrid,White,2022
+74316,SC12,3 AMB,,SC12,JTDBCMFE1P3001824,South Carolina,False,166 AUI,,Toyota ,Corolla Hybrid,Gray,2023
+82102,SC13,3 AMB,,SC13,JTDEBRBE6LJ016392,South Carolina,False,748BCU,,Toyota,Corolla Hybrid,White,2020
+74318,SC14,3 AMB,,SC14,JTDBCMFEXP3008996,South Carolina,False,WFM 244,,Toyota,Corolla Hybrid,Black,2023
+74319,SC15,3 AMB,,SC15,JTDBCMFE0P3009008,South Carolina,False,WFM 243,,Toyota,Corolla Hybrid,Silver,2023
+74304,SC16,3 AMB,,SC16,JTDBCMFE3P3012436,South Carolina,False,WJT976,,Toyota,Corolla Hybrid,Gray,2023
+74320,SC17,3 AMB,,SC17,JTDBCMFE1P3013469,South Carolina,False,717 BJW,,Toyota,Corolla Hybrid,Black,2023
+74321,SC18,3 AMB,,SC18,JTDBCMFEXP3013485,South Carolina,False,WHI 150,,Toyota,Corolla Hybrid,Silver,2023
+74322,SC19,3 AMB,,SC19,JTDBCMFEXP3014264,South Carolina,False,WTY 748,,Toyota,Corolla Hybrid,Silver,2023
+76846,SC20,3 AMB,,SC20,JTDEAMDE7NJ043347,South Carolina,False,562 ADN,,Toyota,Corolla Hybrid,Silver,2022
+76847,SC21,3 AMB,,SC21,JTDEAMDE7NJ043350,South Carolina,False,563 ADN,,Toyota,Corolla Hybrid,Silver,2022
+79456,SC22,3 AMB,,SC22,JTDEAMDE2MJ027183,South Carolina,False,920 AUH,,Toyota,Corolla Hybrid,Silver,2021
+79533,SC23,3 AMB,,SC23,JTDEBRBE2LJ028183,South Carolina,False,808 ADO,,Toyota,Corolla Hybrid,White,2020
+79866,SC24,3 AMB,,SC24,JTDEBRBE9LJ028603,South Carolina,False,496 AUI,,Toyota,Corolla Hybrid,White,2020
+81072,SC25,3 AMB,,SC25,JTDEAMDE1NJ044266,South Carolina,False,602 BCT,,Toyota ,Corolla Hybrid,Silver,2022
+81073,SC26,3 AMB,,SC26,JTDEAMDE8NJ044281,South Carolina,False,603 BCT,,Toyota,Corolla Hybrid,Silver,2022
+82158,SC27,3 AMB,,SC27,JTDEBRBE4LJ010879,South Carolina,False,872BCU,,Toyota,Corolla Hybrid,White,2020
+82348,SC28,3 AMB,,SC28,JTDEAMDE2N3012785,South Carolina,False,397BCU,,Toyota,Corolla Hybrid,Silver,2022
+82725,SC29,3 AMB,,SC29,JTDEAMDE2MJ018144,South Carolina,False,528BJV,,Toyota,Corolla Hybrid,,2021
+82932,SC30,3 AMB,,SC30,JTDBCMFE7S3078013,South Carolina,False,363BJW,,Toyota,Corolla Hybrid,Blue,2025
+82933,SC31,3 AMB,,SC31,JTDBCMFE7SJ041314,South Carolina,False,364BJW,,Toyota,Corolla Hybrid,Black,2025
+83426,SC32,3 AMB,,SC32,JTDBCMFE8SJ041256,South Carolina,False,476BTQ,,Toyota,Corolla Hybrid,Blue/Gray,2025
+84023,SC33,3 AMB,,Sc33,JTDBCMFE3S3101335,South Carolina,False,40372254,,Toyota,Corolla Hybrid,Celestine - Silver/Blue,2025
+84613,SC34,3 AMB,,SC34,JTDBCMFE0S3105732,South Carolina,False, 40377945,,Toyota,Corolla Hybrid,,2025
+84668,SC35,3 AMB,,SC35,JTDBCMFE5S3106200,South Carolina,False,40377946,,Toyota,Corolla Hybrid,Silver,2025
+84575,SC36,3 AMB,,SC36,JTDBCMFE2S3104985,South Carolina,False,40377947,,Toyota,Corolla Hybrid,,2025
